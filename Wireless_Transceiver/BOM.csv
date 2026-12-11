@@ -1,0 +1,9 @@
+Reference,Description,Specification,Quantity_per_node,Status
+J1 J2,Female socket,1x20 2.54mm through-hole,2,Exact MPN and body fit not verified
+J3,Female socket,2x4 2.54mm through-hole,1,Exact MPN and module orientation not verified
+C1,Nonpolar ceramic capacitor,100nF 16V or higher radial 2.54mm pitch,1,Body dimensions and MPN not verified
+C2,Nonpolar ceramic capacitor,10uF 16V or higher radial 2.54mm pitch,1,Body dimensions and effective capacitance not verified
+MOD1,MCU development module,WeAct STM32F411CEU6 Black Pill V2.0 with male headers,1,Reference drawing checked; actual module unverified
+MOD2,Radio module,nRF24L01+ standard PCB antenna non-PA/LNA 2x4 header,1,Reference type only; actual module unverified
+PCB1,Carrier PCB,58.42 x 40.64mm 2-layer 1.6mm FR4 assumed,1,Educational draft not approved for fabrication
+ACC1,USB data cable,Compatible with Black Pill USB connector,1,Accessory
