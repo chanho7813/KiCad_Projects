@@ -1,0 +1,4 @@
+manufacturing-preview/
+*.kicad_prl
+*.lck
+*-backups/
